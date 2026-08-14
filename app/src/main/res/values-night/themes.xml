@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UserProfileRegistration" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors for Dark Mode -->
+        <item name="colorPrimary">@color/primary_400</item>
+        <item name="colorOnPrimary">@color/neutral_900</item>
+        
+        <!-- Secondary Colors for Dark Mode -->
+        <item name="colorSecondary">@color/neutral_400</item>
+        <item name="colorOnSecondary">@color/neutral_900</item>
+        
+        <!-- Background for Dark Mode -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/neutral_50</item>
+
+        <!-- Status Bar for Dark Mode -->
+        <item name="android:statusBarColor">@color/neutral_900</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Text Colors for Dark Mode -->
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+
+        <!-- Components -->
+        <item name="materialButtonStyle">@style/Widget.App.Button.Primary</item>
+        <item name="editTextStyle">@style/Widget.App.EditText</item>
+    </style>
+
+    <style name="Theme.UserProfileRegistration" parent="Base.Theme.UserProfileRegistration" />
+
+    <style name="TextAppearance.App" parent="TextAppearance.Material3.BodyMedium" />
+</resources>
